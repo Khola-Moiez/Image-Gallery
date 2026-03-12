@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumière — Gallery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========================
+       HEADER
+  ========================= -->
+  <header>
+    <div class="logo">Lumi<span>è</span>re</div>
+    <div class="header-meta">Visual Archive · Vol. I</div>
+  </header>
+
+  <!-- ========================
+       HERO
+  ========================= -->
+  <div class="hero-line">
+    <h1>A study in <em>light</em><br>and form</h1>
+    <p class="hero-sub">Curated photography collection</p>
+  </div>
+
+  <!-- ========================
+       FILTER BAR & VIEW TOGGLE
+  ========================= -->
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="nature">Nature</button>
+    <button class="filter-btn" data-filter="urban">Urban</button>
+    <button class="filter-btn" data-filter="abstract">Abstract</button>
+    <div class="filter-divider"></div>
+    <div class="view-toggle">
+      <button class="view-btn active" data-view="grid" title="Grid view">
+        <svg viewBox="0 0 16 16" fill="currentColor"><rect x="0" y="0" width="7" height="7"/><rect x="9" y="0" width="7" height="7"/><rect x="0" y="9" width="7" height="7"/><rect x="9" y="9" width="7" height="7"/></svg>
+      </button>
+      <button class="view-btn" data-view="masonry" title="Masonry view">
+        <svg viewBox="0 0 16 16" fill="currentColor"><rect x="0" y="0" width="7" height="10"/><rect x="9" y="0" width="7" height="6"/><rect x="0" y="12" width="7" height="4"/><rect x="9" y="8" width="7" height="8"/></svg>
+      </button>
+      <button class="view-btn" data-view="list" title="Wide view">
+        <svg viewBox="0 0 16 16" fill="currentColor"><rect x="0" y="0" width="16" height="7"/><rect x="0" y="9" width="16" height="7"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================
+       GALLERY GRID
+  ========================= -->
+  <div class="gallery-wrap">
+    <div class="gallery" id="gallery"></div>
+  </div>
+
+  <!-- ========================
+       LIGHTBOX
+  ========================= -->
+  <div class="lightbox" id="lightbox">
+    <div class="lb-backdrop" id="lb-backdrop"></div>
+    <button class="lb-close" id="lb-close">&#x2715;</button>
+    <div class="lb-container">
+      <div class="lb-img-wrap">
+        <img id="lb-img" src="" alt="">
+      </div>
+      <div class="lb-info">
+        <div>
+          <div class="lb-counter" id="lb-counter">01 / 08</div>
+          <div class="lb-title" id="lb-title">Untitled</div>
+          <div class="lb-desc" id="lb-desc">A captured moment from the collection.</div>
+        </div>
+        <div class="lb-actions">
+          <div class="lb-progress" id="lb-progress"></div>
+          <div class="lb-nav">
+            <button class="lb-nav-btn" id="lb-prev">&#8592;</button>
+            <button class="lb-nav-btn" id="lb-next">&#8594;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="lb-hint">← → arrow keys to navigate · Esc to close</div>
+  </div>
+
+  <!-- ========================
+       FOOTER
+  ========================= -->
+  <footer>
+    <p>Lumière Archive</p>
+    <div class="gold-line"></div>
+    <p>8 works selected</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
